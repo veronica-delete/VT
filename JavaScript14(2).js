@@ -1,16 +1,16 @@
 const IMAGE_SRCS = [
 
-  "https://raw.githubusercontent.com/veronica-delete/VT/refs/heads/main/mamamamama4.png",
+  "https://raw.githack.com/veronica-delete/VT/refs/heads/main/mamamamama4.png",
 
-  "https://raw.githubusercontent.com/veronica-delete/VT/refs/heads/main/ginseng.png",
+  "https://raw.githack.com/veronica-delete/VT/refs/heads/main/ginseng.png",
 
-  "https://raw.githubusercontent.com/veronica-delete/VT/refs/heads/main/gyokuyou.png",
+  "https://raw.githack.com/veronica-delete/VT/refs/heads/main/gyokuyou.png",
 
-  "https://raw.githubusercontent.com/veronica-delete/VT/refs/heads/main/mimimimimimmm.png",
+  "https://raw.githack.com/veronica-delete/VT/refs/heads/main/mimimimimimmm.png",
 
-  "https://raw.githubusercontent.com/veronica-delete/VT/refs/heads/main/nalogggg.png",
+  "https://raw.githack.com/veronica-delete/VT/refs/heads/main/nalogggg.png",
 
-  "https://raw.githubusercontent.com/veronica-delete/VT/refs/heads/main/Mangaa.png"
+  "https://raw.githack.com/veronica-delete/VT/refs/heads/main/Mangaa.png"
 
 ];
 
@@ -26,7 +26,7 @@ const FACE_NAMES = [
 
   "Qian Yunxi",
 
-  " Loulan",
+  "Loulan",
 
   "Bailin"
 
